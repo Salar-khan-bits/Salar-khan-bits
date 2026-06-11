@@ -103,10 +103,10 @@ class SalarKhan:
 
 | Project | Highlights | Stack |
 |---------|-----------|-------|
-| 🕵️ **[Deepfake Detection Ensemble]((https://github.com/Salar-khan-bits/Deepfake_Detection))** | AUC **0.992** after adversarial hardening on 38K attacked images · Stacking ensemble (InceptionV3 + VGG16 + Xception) on 140K faces | PyTorch · TF · Square Attack · NES |
-| ⚡ **[ParaVerRAG]((https://github.com/Salar-khan-bits/ParaVera_Rag))** | **61.5% faster** fact-checking · **1.42× end-to-end speedup** · zero quality loss (Token F1 0.345) | Python · NLI · RAG · NQ/TriviaQA |
+| 🕵️ **[Deepfake Detection Ensemble](https://github.com/Salar-khan-bits/Deepfake_Detection)** | AUC **0.992** after adversarial hardening on 38K attacked images · Stacking ensemble (InceptionV3 + VGG16 + Xception) on 140K faces | PyTorch · TF · Square Attack · NES |
+| ⚡ **[ParaVerRAG](https://github.com/Salar-khan-bits/ParaVera_Rag)** | **61.5% faster** fact-checking · **1.42× end-to-end speedup** · zero quality loss (Token F1 0.345) | Python · NLI · RAG · NQ/TriviaQA |
 | 🏬 **[Walmart Real-Time DWH & HYBRIDJOIN ETL](https://github.com/Salar-khan-bits/walmart-dw-hybridjoin)** | Ingests **550K+ records at 100K rows/s** via multithreaded hybrid join · 20 BI queries | Python · MySQL · Star Schema |
-| 🚁 **[AeroNet Lite]([https://github.com/Salar-khan-bits](https://github.com/abdullahnadeem10-fast/AeroNet))** | Autonomous drone delivery sim · **93.1% anomaly detection** accuracy · A\* path planning + Genetic Algorithm fleet selector | Python · CSP · RF · A\* |
+| 🚁 **[AeroNet Lite](https://github.com/abdullahnadeem10-fast/AeroNet)** | Autonomous drone delivery sim · **93.1% anomaly detection** accuracy · A\* path planning + Genetic Algorithm fleet selector | Python · CSP · RF · A\* |
 
 </div>
 
