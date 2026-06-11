@@ -20,18 +20,15 @@
 ## 🧠 About Me
 
 ```python
-salar = {
-    "role"      : "ML/AI Engineer @ FAST-NUCES Data Insight Lab",
-    "education" : "BS Data Science — FAST-NUCES (2023–2027)",
-    "focus"     : ["Medical Imaging", "Computer Vision", "NLP/RAG", "MLOps"],
-    "current"   : [
-        "Cancer classification across 418 WSIs & 1.46M patches",
-        "Benchmarking 6 vision foundation models (CONCH, UNI-2h, Virchow2…)",
-        "Multimodal LLM evaluation for pathology VLMs",
-    ],
-    "seeking"   : "ML/AI Engineering roles in CV, medical imaging & data infra",
-    "location"  : "Rawalpindi, Pakistan 🇵🇰",
-}
+class SalarKhan:
+    def __init__(self):
+        self.role       = "ML/AI Engineer @ FAST-NUCES Data Insight Lab"
+        self.education  = "BS Data Science, FAST-NUCES Islamabad (2023–2027)"
+        self.focus      = ["Computer Vision", "Medical Imaging", "Adversarial ML", "RAG"]
+        self.currently  = "Benchmarking pathology VLMs across 418 WSIs & 1.46M patches"
+
+    def daily_fuel(self):
+        return ["PyTorch", "Hugging Face", "coffee ☕"]
 ```
 
 ---
@@ -106,10 +103,10 @@ salar = {
 
 | Project | Highlights | Stack |
 |---------|-----------|-------|
-| 🕵️ **[Deepfake Detection Ensemble](https://github.com/Salar-khan-bits)** | AUC **0.992** after adversarial hardening on 38K attacked images · Stacking ensemble (InceptionV3 + VGG16 + Xception) on 140K faces | PyTorch · TF · Square Attack · NES |
-| ⚡ **[ParaVerRAG](https://github.com/Salar-khan-bits)** | **61.5% faster** fact-checking · **1.42× end-to-end speedup** · zero quality loss (Token F1 0.345) | Python · NLI · RAG · NQ/TriviaQA |
-| 🏬 **[Walmart Real-Time DWH & HYBRIDJOIN ETL](https://github.com/Salar-khan-bits)** | Ingests **550K+ records at 100K rows/s** via multithreaded hybrid join · 20 BI queries | Python · MySQL · Star Schema |
-| 🚁 **[AeroNet Lite](https://github.com/Salar-khan-bits)** | Autonomous drone delivery sim · **93.1% anomaly detection** accuracy · A\* path planning + Genetic Algorithm fleet selector | Python · CSP · RF · A\* |
+| 🕵️ **[Deepfake Detection Ensemble]((https://github.com/Salar-khan-bits/Deepfake_Detection))** | AUC **0.992** after adversarial hardening on 38K attacked images · Stacking ensemble (InceptionV3 + VGG16 + Xception) on 140K faces | PyTorch · TF · Square Attack · NES |
+| ⚡ **[ParaVerRAG]((https://github.com/Salar-khan-bits/ParaVera_Rag))** | **61.5% faster** fact-checking · **1.42× end-to-end speedup** · zero quality loss (Token F1 0.345) | Python · NLI · RAG · NQ/TriviaQA |
+| 🏬 **[Walmart Real-Time DWH & HYBRIDJOIN ETL](https://github.com/Salar-khan-bits/walmart-dw-hybridjoin)** | Ingests **550K+ records at 100K rows/s** via multithreaded hybrid join · 20 BI queries | Python · MySQL · Star Schema |
+| 🚁 **[AeroNet Lite]([https://github.com/Salar-khan-bits](https://github.com/abdullahnadeem10-fast/AeroNet))** | Autonomous drone delivery sim · **93.1% anomaly detection** accuracy · A\* path planning + Genetic Algorithm fleet selector | Python · CSP · RF · A\* |
 
 </div>
 
